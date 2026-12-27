@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="robots" content="noindex">
+<title>Somnio</title>
+<link rel="icon" href="sprites/spr_rightstop_0.png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<main id="stage">
+  <canvas id="screen" width="1440" height="1080" aria-label="Somnio game screen"></canvas>
+  <p id="message" role="status">Loading…</p>
+</main>
+<nav id="touch" aria-label="Touch controls">
+  <div class="group">
+    <button data-key="Left" aria-label="Left">◀</button>
+    <button data-key="Right" aria-label="Right">▶</button>
+  </div>
+  <div class="group powers">
+    <button data-key="S">Slow</button>
+    <button data-key="D">Flip</button>
+    <button data-key="F">Flash</button>
+    <button data-key="Up" class="jump">Jump</button>
+  </div>
+</nav>
+<footer>
+  <span class="keys">Arrows: move and jump. S: slow time. D: reverse gravity. F: teleport. V / B: previous / next level.</span>
+  <button data-key="R">Restart (R)</button>
+  <button id="mute">Sound: on</button>
+</footer>
+</body>
+</html>

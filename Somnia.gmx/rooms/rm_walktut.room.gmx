@@ -21,9 +21,10 @@ keyboard_set_map(ord("D"),"");
 keyboard_clear(ord("F"));
 keyboard_set_map(ord("F"),"");
 audio_stop_sound(snd_menu);
-if !audio_music_is_playing()
+globalvar level_music; 
+if !audio_is_playing(snd_levelLoop)
    {
-   audio_play_music(snd_levelLoop, true);
+        level_music = audio_play_sound(snd_levelLoop, 10, true);
    }</code>
   <enableViews>-1</enableViews>
   <clearViewBackground>-1</clearViewBackground>
@@ -69,7 +70,7 @@ if !audio_music_is_playing()
     <instance objName="obj_character" x="16" y="432" name="inst_6C6A2F60" locked="0" code="" scaleX="1" scaleY="1" colour="4294967295" rotation="0"/>
     <instance objName="obj_block" x="0" y="0" name="inst_EB77CE71" locked="0" code="" scaleX="1" scaleY="29" colour="4294967295" rotation="0"/>
     <instance objName="obj_block" x="0" y="464" name="inst_58C435F3" locked="0" code="" scaleX="40" scaleY="1" colour="4294967295" rotation="0"/>
-    <instance objName="obj_block" x="624" y="0" name="inst_99CFFFFD" locked="0" code="" scaleX="1" scaleY="29.8666667938232" colour="4294967295" rotation="0"/>
+    <instance objName="obj_block" x="624" y="-14" name="inst_99CFFFFD" locked="0" code="" scaleX="1" scaleY="29.86669921875" colour="4294967295" rotation="0"/>
     <instance objName="obj_block" x="16" y="0" name="inst_F99DE1A8" locked="0" code="" scaleX="38" scaleY="1" colour="4294967295" rotation="0"/>
     <instance objName="obj_mindpower" x="16" y="16" name="inst_BBC46A1B" locked="0" code="" scaleX="1" scaleY="1" colour="4294967295" rotation="0"/>
     <instance objName="obj_block" x="320" y="368" name="inst_67AFC1AB" locked="0" code="" scaleX="8" scaleY="1" colour="4294967295" rotation="0"/>
@@ -89,6 +90,9 @@ if !audio_music_is_playing()
     <instance objName="obj_blockv" x="272" y="224" name="inst_F8CF0F22" locked="0" code="" scaleX="-1" scaleY="1" colour="4294967295" rotation="0"/>
     <instance objName="obj_blockv" x="336" y="224" name="inst_0D42AABA" locked="0" code="" scaleX="1" scaleY="1" colour="4294967295" rotation="0"/>
     <instance objName="obj_deathsplatter" x="0" y="16" name="inst_0D47DF6C" locked="0" code="" scaleX="1" scaleY="1" colour="4294967295" rotation="0"/>
+    <instance objName="obj_straightarrow" x="248" y="161" name="inst_5CD5A674" locked="0" code="" scaleX="0.959999978542328" scaleY="1" colour="4294967295" rotation="-25"/>
+    <instance objName="obj_straightarrow" x="317" y="141" name="inst_55513762" locked="0" code="" scaleX="1" scaleY="1" colour="4294967295" rotation="-91"/>
+    <instance objName="obj_straightarrow" x="376" y="177" name="inst_A2093EBE" locked="0" code="" scaleX="1" scaleY="1" colour="4294967295" rotation="-147"/>
   </instances>
   <tiles>
     <tile bgName="back_tiles" x="144" y="80" w="16" h="16" xo="68" yo="0" id="10000301" name="inst_587D0948" depth="1000000" locked="0" colour="4294967295" scaleX="1" scaleY="1"/>
