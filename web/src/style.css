@@ -73,5 +73,7 @@ button:active { background: #3a3a42; }
   #touch { position: fixed; inset: auto 0 0; max-width: none; align-items: end; padding: 12px; pointer-events: none; }
   #touch button { pointer-events: auto; min-width: 54px; height: 54px; opacity: 0.8; }
   #touch .locked { opacity: 0.25; }
+  .powers { grid-template-columns: repeat(2, auto); }
+  .powers .jump { grid-column: auto; }
   footer { position: fixed; top: 8px; left: 8px; flex-direction: column; align-items: start; }
 }
